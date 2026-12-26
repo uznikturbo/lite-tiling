@@ -1,4 +1,4 @@
-#lite-tiling
+# lite-tiling
 
 A lightweight, **niri**-style scrolling tiling window manager for **Windows 11**, written in **Rust** using the raw **Win32 API** (`windows-sys`) with zero frameworks and no external config parser dependecies.
 

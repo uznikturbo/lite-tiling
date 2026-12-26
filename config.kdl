@@ -1,0 +1,57 @@
+layout {
+	gaps 8
+	outer-gaps 8
+
+	default-column-width 0.5
+
+	preset-column-widths 0.33 0.5 0.67 1.0
+
+	conter-focused-column "on-overflow"
+}
+
+output "DISPLAY1" {
+	scale "auto"
+}
+
+window-rule {
+	match app-id="CalculatorApp.exe"
+	floating true
+}
+
+window-rule {
+	match app-id="Taskmgr.exe"
+	floating true
+}
+
+window-rule {
+	match app-id="mstsc.exe"
+	floating true
+}
+
+window-rule {
+	match title="Settings"
+	floating true
+}
+
+window-rule {
+	match app-id="Code.exe"
+	default-column-width 0.67
+}
+
+binds {
+	Alt+Return { spawn "wt.exe"; }
+	Alt+Q { close-window; }
+
+	Alt+H { focus-column-left; }
+	Alt+L { focus-column-right; }
+
+	Alt+Shift+H { move-column-left; }
+	Alt+Shift+L { move-column-right; }
+
+	Alt+R { switch-preset-column-width; }
+	Alt+F { maximize-column; }
+	Alt+Shift+Space { toggle-floating; }
+
+	Alt+Shift+R { reload-config; }
+	Alt+Ctrl+R { retile; }
+	Alt+Shift+Q { quit; }

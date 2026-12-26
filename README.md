@@ -55,6 +55,17 @@ On first launch, `lite-tiling` automatically creates `%APPDATA%\lite-tiling\` an
 
 ```text
 lite-tiling/
+├── src/
+│   ├── main.rs      # entry point, message loop, action dispatch
+│   ├── config.rs    # config types, config.kdl parser, built-in defaults
+│   ├── hooks.rs     # WinEvent hooks and global hotkey registration
+│   ├── layout.rs    # per-monitor column strips, focus, scrolling, animation
+│   └── win32.rs     # Win32 helpers: monitors, windows, DPI, DWM, placement
+├── Cargo.toml       # package manifest and release profile
+├── Cargo.lock       # locked dependency versions
+├── config.kdl       # example configuration
+├── .gitignore
+└── README.md
 ```
 
 ---

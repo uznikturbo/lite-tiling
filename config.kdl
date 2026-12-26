@@ -6,7 +6,7 @@ layout {
 
 	preset-column-widths 0.33 0.5 0.67 1.0
 
-	conter-focused-column "on-overflow"
+	center-focused-column "on-overflow"
 }
 
 output "DISPLAY1" {

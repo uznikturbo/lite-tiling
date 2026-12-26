@@ -246,7 +246,7 @@ pub fn get_window_exe_name(hwnd_raw: isize) -> String {
             return String::new();
         }
 
-        let mut buf = vec![0u16, 1012];
+        let mut buf = vec![0u16; 1012];
         let mut size = buf.len() as u32;
         let ok = QueryFullProcessImageNameW(process, 0, buf.as_mut_ptr(), &mut size);
         CloseHandle(process);
